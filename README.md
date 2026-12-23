@@ -2,6 +2,12 @@
   <img src="assets/meenal-hero-portrait.svg" width="100%" alt="Meenal Patro — learning by building.">
 </a>
 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BCA+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Tech+Enthusiast+%F0%9F%9A%80;Always+Learning+New+Things+%E2%9C%A8" />
+</p>
+
+
 <p align="center">
   <a href="https://meenalpatro.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-701A3D?style=for-the-badge&labelColor=190B12&logo=githubpages&logoColor=F8F0F3" alt="Portfolio"></a>
   <a href="https://github.com/MeenalPatro"><img src="https://img.shields.io/badge/GitHub-MeenalPatro-701A3D?style=for-the-badge&labelColor=190B12&logo=github&logoColor=F8F0F3" alt="GitHub profile"></a>
@@ -77,3 +83,37 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=MeenalPatro&theme=tokyo-night" width="100%" />
 </p>
+
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/MeenalPatro">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+
+## 💻 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,php,mysql,laravel,androidstudio,git,github,vscode"/>
+</p>
+
+
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MeenalPatro&label=Profile%20Views&color=blueviolet&style=for-the-badge"/>
+</p>
+
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
+</p>
+
