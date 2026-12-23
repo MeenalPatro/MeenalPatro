@@ -42,3 +42,38 @@
   <a href="https://www.linkedin.com/in/meenal-patro-1b607032b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-701A3D?style=for-the-badge&labelColor=190B12&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn"></a>&nbsp;
   <a href="https://github.com/MeenalPatro"><img src="https://img.shields.io/badge/GitHub-Follow-701A3D?style=for-the-badge&labelColor=190B12&logo=github&logoColor=F8F0F3" alt="GitHub profile"></a>
 </p><a href="https://meenalpatro.github.io/"><img src="assets/footer-signature-v2.svg" width="100%" alt="Meenal Patro — learning one project at a time."></a>
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MeenalPatro&show_icons=true&theme=tokyonight&include_all_commits=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MeenalPatro&layout=compact&theme=tokyonight" />
+</p>
+
+
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MeenalPatro&theme=tokyonight&hide_border=true" />
+</p>
+
+
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MeenalPatro&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MeenalPatro&theme=tokyo-night" width="100%" />
+</p>
