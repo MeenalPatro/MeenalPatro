@@ -1,11 +1,11 @@
-<a href="https://meenalpatro.github.io/">
-  <img src="assets/meenal-hero-portrait.svg" width="100%" alt="Meenal Patro — learning by building.">
-</a>
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BCA+Student+%F0%9F%8E%93;Software+Developer+%F0%9F%92%BB;Tech+Enthusiast+%F0%9F%9A%80;Always+Learning+New+Things+%E2%9C%A8" />
 </p>
+
+<a href="https://meenalpatro.github.io/">
+  <img src="assets/meenal-hero-portrait.svg" width="100%" alt="Meenal Patro — learning by building.">
+</a>
 
 
 <p align="center">
